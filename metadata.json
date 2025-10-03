@@ -1,0 +1,5 @@
+{
+  "name": "RVR App",
+  "description": "A Progressive Web App (PWA) for an online radio station, allowing users to listen live, read news, upload content, and participate in polls.",
+  "requestFramePermissions": []
+}
