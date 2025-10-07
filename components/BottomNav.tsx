@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { NavLink } from 'react-router-dom';
 import { HomeIcon, RadioIcon, NewspaperIcon, CloudArrowUpIcon, ChartBarIcon, ChatBubbleLeftEllipsisIcon } from './icons';
@@ -10,7 +11,6 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { path: '/', label: 'Acasă', icon: <HomeIcon /> },
-  { path: '/radio', icon: <RadioIcon /> },
   { path: '/news', label: 'Știri', icon: <NewspaperIcon /> },
   { path: '/upload', label: 'Încărcare', icon: <CloudArrowUpIcon /> },
   { path: '/polls', label: 'Sondaje', icon: <ChartBarIcon /> },
@@ -19,10 +19,10 @@ const navItems: NavItem[] = [
 
 const BottomNav: React.FC = () => {
   const activeLinkClass = 'text-gold-accent';
-  const inactiveLinkClass = 'text-gray-400 hover:text-white';
+  const inactiveLinkClass = 'text-sky-300 hover:text-white';
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 bg-marine-blue border-t border-gray-700 bg-opacity-90 backdrop-blur-sm">
+    <nav className="fixed bottom-0 left-0 right-0 bg-marine-blue border-t border-gray-200/20 bg-opacity-90 backdrop-blur-sm">
       <div className="flex justify-around max-w-2xl mx-auto">
         {navItems.map((item) => (
           <NavLink
